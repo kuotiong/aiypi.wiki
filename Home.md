@@ -23,3 +23,5 @@ config /etc/dhcp/dhcpd.conf
 add entry in /etc/default/hostapd for conf file
 
 
+systemctl enable hostapd
+systemctl enable isc-dhcp-server
