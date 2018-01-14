@@ -10,6 +10,7 @@ Packages:
 hostapd
 isc-dhcp-server
 iptables-persistent
+apt-get install mps-youtube youtube-dl
 
 Setup pi as a hotspot
 
